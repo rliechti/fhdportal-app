@@ -7,7 +7,6 @@
                     <v-progress-circular color="primary" indeterminate></v-progress-circular>
                 </p>
                 <div v-else>
-                    <template v-if="visibleStudies.length">
                         <DataTable
                             table-id="submissions"
                             :items="visibleStudies"
@@ -16,6 +15,15 @@
                             :primary-action="primaryAction"
                             @primary-action="openNewStudy"
                         >
+                            <template #no-data>
+                                <div class="pa-4 text-center">
+                                    <p class="text-center" v-if="showNewStudy">
+                                        No submissions yet. Click "New Submission" to get started.
+                                    </p>
+                                    <p class="text-center" v-else>No submissions found</p>
+                                </div>
+                            </template>
+
                             <template #header.nb_samples="{}"
                                 ><span>
                                     <v-tooltip activator="parent" location="bottom"
@@ -147,7 +155,6 @@
                                 <StatusChip :status="value" />
                             </template>
                         </DataTable>
-                    </template>
                 </div>
             </v-container>
         </v-sheet>
