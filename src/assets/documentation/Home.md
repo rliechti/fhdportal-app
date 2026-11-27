@@ -2,7 +2,7 @@
 defineProps(['country_adjective','country_name'])
 </script>
 
-## Welcome to the {{ country_adjective }} node of the Federated European Genome-phenome Archive (Federated EGA or FEGA), part of the [EGA ELIXIR core data resource](https://elixir-europe.org/platforms/data/core-data-resources).
+## Welcome to the {{ country_adjective }} node of the Federated European Genome-phenome Archive (Federated EGA, or FEGA), a member of the FEGA network that enables secure federated access to human genomic and phenotypic data across Europe.
 
   
 
